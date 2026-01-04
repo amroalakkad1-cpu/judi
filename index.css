@@ -1,0 +1,7 @@
+.root{
+    --main-green:rgb(25, 222, 25);
+}
+.h1{
+    padding: 1px;
+    color: var(--main-green);
+}
